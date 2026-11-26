@@ -1,28 +1,28 @@
 class Codelens < Formula
   desc "Code stats, health scores, hotspots, coupling, diffs, and cost estimation"
   homepage "https://github.com/DropFan/codelens"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/DropFan/codelens/releases/download/v0.3.1-rust/codelens-0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "9fc5a5a8343f4968973cbfbd5dd3d9b7ce4f0686b33341f0422a4ce62b09da57"
+      url "https://github.com/DropFan/codelens/releases/download/v0.4.0-rust/codelens-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d977f6dabaff1a399f79f0ac0d753a92c4f176c32e9bbfe35234b24c44861f39"
     end
     on_arm do
-      url "https://github.com/DropFan/codelens/releases/download/v0.3.1-rust/codelens-0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d73f561acba2decdbab1bf28e7820d8d8b505808b2c93ce79316420262c0754c"
+      url "https://github.com/DropFan/codelens/releases/download/v0.4.0-rust/codelens-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "157c70618ccf2b3236120c68ed6f28af3fbbded154ab29bf664c21085ced14ec"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/DropFan/codelens/releases/download/v0.3.1-rust/codelens-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "39858ed192f8a0dc271aa38a9301c871caef24ef3acd6f7c336df4416c937d19"
+      url "https://github.com/DropFan/codelens/releases/download/v0.4.0-rust/codelens-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e9db92ecd029348f46c19db5920a832277094872c54ca67a1b5ebb0a4afde23f"
     end
     on_arm do
-      url "https://github.com/DropFan/codelens/releases/download/v0.3.1-rust/codelens-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f69dd32499d2f397851ac3a61e16e3217071ee14c39a6f14f527cec13d1bf9e1"
+      url "https://github.com/DropFan/codelens/releases/download/v0.4.0-rust/codelens-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f80c52e6882114a161d51e492c89d3fe7cf729d9945f53cebeb62ab31979244"
     end
   end
 
